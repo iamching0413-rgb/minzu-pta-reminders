@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//民族國小家長會//家長問卷填答提醒//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:民族國小家長問卷填答提醒
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:minzu-pta-questionnaire-20261215@mces.tp.edu.tw
+DTSTAMP:20261202T040000Z
+DTSTART;TZID=Asia/Taipei:20261215T120000
+DTEND;TZID=Asia/Taipei:20261215T120500
+SUMMARY:民族國小家長問卷填答提醒
+DESCRIPTION:親愛的家長您好：\n家長問卷開放填答時間為 115
+  年 12 月 4 日至 116 年 3 月 15 日，請您撥空填答，每位學
+ 生填一份，採無記名方式，已填過的家長請忽略此提醒
+ 。\n\n方式一：酷課 App「回條調查表」（需先完成親子綁
+ 定）\n・親子綁定操作說明：https://drive.google.com/file/d/1P6M
+ zkVnS_3GZA_vJQhiG_Njuat49C73s/view?usp=sharing\n・酷課 App 問卷填答
+ 操作說明：https://drive.google.com/file/d/1L1Yq_mPOxqfle9kpf3IAZuzG2A
+ IYaML_/view?usp=sharing\n\n方式二：直接開啟問卷連結，輸入
+ 學生學號（可從數位學生證查得）和身分證後四碼即可
+ 填答：\nhttps://qafe.tp.edu.tw/QaulitySubsidy/QualityEvaluation/Parent?
+ FGD_ID=11501001&T_ID=1150100124&GroupByType=120&SCHOOL_NO=313607&SS_ID=1\n
+ \n謝謝您的參與！ 民族國小 敬啟
+URL:https://qafe.tp.edu.tw/QaulitySubsidy/QualityEvaluation/Parent?FGD_ID=1
+ 1501001&T_ID=1150100124&GroupByType=120&SCHOOL_NO=313607&SS_ID=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:民族國小家長問卷填答提醒
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:minzu-pta-questionnaire-20270115@mces.tp.edu.tw
+DTSTAMP:20261202T040000Z
+DTSTART;TZID=Asia/Taipei:20270115T120000
+DTEND;TZID=Asia/Taipei:20270115T120500
+SUMMARY:民族國小家長問卷填答提醒
+DESCRIPTION:親愛的家長您好：\n家長問卷開放填答時間為 115
+  年 12 月 4 日至 116 年 3 月 15 日，請您撥空填答，每位學
+ 生填一份，採無記名方式，已填過的家長請忽略此提醒
+ 。\n\n方式一：酷課 App「回條調查表」（需先完成親子綁
+ 定）\n・親子綁定操作說明：https://drive.google.com/file/d/1P6M
+ zkVnS_3GZA_vJQhiG_Njuat49C73s/view?usp=sharing\n・酷課 App 問卷填答
+ 操作說明：https://drive.google.com/file/d/1L1Yq_mPOxqfle9kpf3IAZuzG2A
+ IYaML_/view?usp=sharing\n\n方式二：直接開啟問卷連結，輸入
+ 學生學號（可從數位學生證查得）和身分證後四碼即可
+ 填答：\nhttps://qafe.tp.edu.tw/QaulitySubsidy/QualityEvaluation/Parent?
+ FGD_ID=11501001&T_ID=1150100124&GroupByType=120&SCHOOL_NO=313607&SS_ID=1\n
+ \n謝謝您的參與！ 民族國小 敬啟
+URL:https://qafe.tp.edu.tw/QaulitySubsidy/QualityEvaluation/Parent?FGD_ID=1
+ 1501001&T_ID=1150100124&GroupByType=120&SCHOOL_NO=313607&SS_ID=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:民族國小家長問卷填答提醒
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:minzu-pta-questionnaire-20270215@mces.tp.edu.tw
+DTSTAMP:20261202T040000Z
+DTSTART;TZID=Asia/Taipei:20270215T120000
+DTEND;TZID=Asia/Taipei:20270215T120500
+SUMMARY:民族國小家長問卷填答提醒
+DESCRIPTION:親愛的家長您好：\n家長問卷開放填答時間為 115
+  年 12 月 4 日至 116 年 3 月 15 日，請您撥空填答，每位學
+ 生填一份，採無記名方式，已填過的家長請忽略此提醒
+ 。\n\n方式一：酷課 App「回條調查表」（需先完成親子綁
+ 定）\n・親子綁定操作說明：https://drive.google.com/file/d/1P6M
+ zkVnS_3GZA_vJQhiG_Njuat49C73s/view?usp=sharing\n・酷課 App 問卷填答
+ 操作說明：https://drive.google.com/file/d/1L1Yq_mPOxqfle9kpf3IAZuzG2A
+ IYaML_/view?usp=sharing\n\n方式二：直接開啟問卷連結，輸入
+ 學生學號（可從數位學生證查得）和身分證後四碼即可
+ 填答：\nhttps://qafe.tp.edu.tw/QaulitySubsidy/QualityEvaluation/Parent?
+ FGD_ID=11501001&T_ID=1150100124&GroupByType=120&SCHOOL_NO=313607&SS_ID=1\n
+ \n謝謝您的參與！ 民族國小 敬啟
+URL:https://qafe.tp.edu.tw/QaulitySubsidy/QualityEvaluation/Parent?FGD_ID=1
+ 1501001&T_ID=1150100124&GroupByType=120&SCHOOL_NO=313607&SS_ID=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:民族國小家長問卷填答提醒
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:minzu-pta-questionnaire-20270314@mces.tp.edu.tw
+DTSTAMP:20261202T040000Z
+DTSTART;TZID=Asia/Taipei:20270314T120000
+DTEND;TZID=Asia/Taipei:20270314T120500
+SUMMARY:民族國小家長問卷填答提醒
+DESCRIPTION:親愛的家長您好：\n【明天（3/15）就是最後一天
+ 囉！】\n民族國小教育品質保證家長問卷將於明天（116/3/
+ 15）截止，每位學生填一份、採無記名，還沒填的家長請
+ 把握時間；已填過的請忽略此提醒。\n\n方式一：酷課 App
+ 「回條調查表」（需先完成親子綁定）\n・親子綁定操作
+ 說明：https://drive.google.com/file/d/1P6MzkVnS_3GZA_vJQhiG_Njuat49C73s
+ /view?usp=sharing\n・酷課 App 問卷填答操作說明：https://drive.
+ google.com/file/d/1L1Yq_mPOxqfle9kpf3IAZuzG2AIYaML_/view?usp=sharing\n\n
+ 方式二：直接開啟問卷連結，輸入學生學號（可從數位
+ 學生證查得）和身分證後四碼即可填答：\nhttps://qafe.tp.ed
+ u.tw/QaulitySubsidy/QualityEvaluation/Parent?FGD_ID=11501001&T_ID=11501001
+ 24&GroupByType=120&SCHOOL_NO=313607&SS_ID=1\n\n謝謝您的參與！ 民
+ 族國小 敬啟
+URL:https://qafe.tp.edu.tw/QaulitySubsidy/QualityEvaluation/Parent?FGD_ID=1
+ 1501001&T_ID=1150100124&GroupByType=120&SCHOOL_NO=313607&SS_ID=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:民族國小家長問卷填答提醒
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
